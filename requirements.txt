@@ -1,0 +1,4 @@
+# Python deps for the FootfallCam staff-identification kit
+opencv-python>=4.5
+numpy>=1.20
+matplotlib>=3.4

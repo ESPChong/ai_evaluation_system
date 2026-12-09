@@ -1,0 +1,335 @@
+{
+  "video": "sample.mp4",
+  "frames": 1341,
+  "fps": 25.0,
+  "duration_s": 53.64,
+  "resolution": "960x720",
+  "n_staff": 3,
+  "staff": [
+    {
+      "staff_id": "S1",
+      "track_ids": [
+        44,
+        50,
+        53,
+        54,
+        56,
+        57,
+        59,
+        67,
+        74,
+        76,
+        27,
+        61
+      ],
+      "intervals_frames": [
+        [
+          115,
+          637
+        ]
+      ],
+      "intervals_time": [
+        [
+          4.6,
+          25.48
+        ]
+      ],
+      "intervals_motion_frames": [
+        [
+          115,
+          135
+        ],
+        [
+          138,
+          139
+        ],
+        [
+          142,
+          143
+        ],
+        [
+          319,
+          321
+        ],
+        [
+          323,
+          335
+        ],
+        [
+          339,
+          397
+        ],
+        [
+          399,
+          411
+        ],
+        [
+          423,
+          496
+        ],
+        [
+          502,
+          524
+        ],
+        [
+          528,
+          543
+        ],
+        [
+          546,
+          561
+        ],
+        [
+          563,
+          606
+        ],
+        [
+          615,
+          622
+        ],
+        [
+          625,
+          635
+        ],
+        [
+          637,
+          637
+        ]
+      ],
+      "motion_frames": 306,
+      "interpolated_frames": 217,
+      "present_frames": 523,
+      "tag_positive_frames": 75,
+      "checked_frames": 304,
+      "vote": 0.247,
+      "path_px": 7946.3,
+      "mean_xy": [
+        462,
+        398
+      ]
+    },
+    {
+      "staff_id": "S2",
+      "track_ids": [
+        45,
+        75,
+        81,
+        86,
+        96,
+        103,
+        104,
+        115,
+        119,
+        135,
+        139,
+        127,
+        142,
+        144
+      ],
+      "intervals_frames": [
+        [
+          327,
+          1269
+        ]
+      ],
+      "intervals_time": [
+        [
+          13.08,
+          50.76
+        ]
+      ],
+      "intervals_motion_frames": [
+        [
+          327,
+          328
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          337,
+          338
+        ],
+        [
+          340,
+          344
+        ],
+        [
+          350,
+          375
+        ],
+        [
+          563,
+          602
+        ],
+        [
+          606,
+          610
+        ],
+        [
+          614,
+          617
+        ],
+        [
+          620,
+          624
+        ],
+        [
+          634,
+          634
+        ],
+        [
+          636,
+          645
+        ],
+        [
+          650,
+          650
+        ],
+        [
+          652,
+          657
+        ],
+        [
+          793,
+          875
+        ],
+        [
+          878,
+          906
+        ],
+        [
+          909,
+          971
+        ],
+        [
+          974,
+          1144
+        ],
+        [
+          1149,
+          1150
+        ],
+        [
+          1152,
+          1230
+        ],
+        [
+          1232,
+          1240
+        ],
+        [
+          1244,
+          1254
+        ],
+        [
+          1257,
+          1269
+        ]
+      ],
+      "motion_frames": 568,
+      "interpolated_frames": 375,
+      "present_frames": 943,
+      "tag_positive_frames": 157,
+      "checked_frames": 546,
+      "vote": 0.288,
+      "path_px": 18475.4,
+      "mean_xy": [
+        532,
+        469
+      ]
+    },
+    {
+      "staff_id": "S3",
+      "track_ids": [
+        100,
+        101,
+        138,
+        177
+      ],
+      "intervals_frames": [
+        [
+          842,
+          1340
+        ]
+      ],
+      "intervals_time": [
+        [
+          33.68,
+          53.6
+        ]
+      ],
+      "intervals_motion_frames": [
+        [
+          842,
+          850
+        ],
+        [
+          852,
+          868
+        ],
+        [
+          870,
+          871
+        ],
+        [
+          902,
+          902
+        ],
+        [
+          940,
+          940
+        ],
+        [
+          1169,
+          1170
+        ],
+        [
+          1184,
+          1189
+        ],
+        [
+          1310,
+          1310
+        ],
+        [
+          1319,
+          1340
+        ]
+      ],
+      "motion_frames": 61,
+      "interpolated_frames": 438,
+      "present_frames": 499,
+      "tag_positive_frames": 30,
+      "checked_frames": 60,
+      "vote": 0.5,
+      "path_px": 1318.5,
+      "mean_xy": [
+        514,
+        475
+      ]
+    }
+  ],
+  "staff_present_frames": 1226,
+  "staff_presence_ratio": 0.914,
+  "presence_intervals_frames": [
+    [
+      115,
+      1340
+    ]
+  ],
+  "presence_intervals_time": [
+    [
+      4.6,
+      53.6
+    ]
+  ],
+  "n_all_tracks": 178,
+  "n_tag_fragments": 39,
+  "timing": {
+    "processing_s": 18.07,
+    "fps_processing": 74.2,
+    "realtime_factor": 2.97
+  }
+}
